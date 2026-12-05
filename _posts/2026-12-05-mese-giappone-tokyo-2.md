@@ -12,7 +12,7 @@ tags:
 - japan
 ---
 
-Seconda settimana di un mese a Tokyo. Abbiamo fatto un sacco di cose, tendenzialmente coprendo un quartiere al giorno, spingendoci nel weekend fino a Enoshima e poi Kamakura in serata per una gitarella fuori porta. Devo dire che è bellissimo sentirsi liberi di esplorare un po' più a fondo quartieri anche già visitati, senza il vincolo di quei pochi giorni a uno è sempre legato quando visita una capitale del genere.
+Seconda settimana di un mese a Tokyo. Abbiamo fatto un sacco di cose, tendenzialmente coprendo un quartiere al giorno, spingendoci nel weekend fino a Enoshima e poi Kamakura in serata per una gitarella fuori porta. Devo dire che è bellissimo sentirsi liberi di esplorare un po' più a fondo quartieri anche già visitati, senza il vincolo di quei pochi giorni a cui uno è sempre legato quando visita una capitale del genere.
 
 ![Una libreria a Jinbocho](https://gitlab.com/dottorblaster/blog-images/-/raw/master/images/un-mese-tokyo-2026/IMG_7178.JPG)
 
