@@ -34,6 +34,9 @@ class Default < Thor
   def new(slug)
     datename = dateify(slug)
     filename = "_posts/#{datename}.md"
+    if File.exist?(filename)
+      abort('Refusing to overwrite existing post: '.red + filename.to_s.yellow)
+    end
     File.new(filename, 'w')
     puts('Created file: '.green + filename.to_s.yellow)
   end
