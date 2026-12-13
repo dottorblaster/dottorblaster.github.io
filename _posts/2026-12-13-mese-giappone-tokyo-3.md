@@ -51,7 +51,7 @@ In particolare però rivisitando Nakano Broadway e guardando con cupidigia i boz
 
 Cosa dire: è stata una settimana che ci ha permesso di vivere attimi di vita "regolare", e attimi estremamente speciali. Una parte di me non vede l'ora di tornare: ci mancano gli amici, ci manca comunque casa nostra perché non siamo dei mostri apolidi, ci mancano i familiari e ci manca sicuramente Santa Maria delle Mole. A me personalmente manca anche lavorare sprofondando nella mia Secret Lab. Tokyo però ci ha accolto, e ci stiamo cominciando ad accorgere che terminare il legame che abbiamo maturato con alcune persone qui a Shinagawa, sia pur minuscolo, sarà una sofferenza.
 
-![Agnese che colora una tovaglietta con dovizia e peperlizia, da Paperboy a Shinjuku](https://gitlab.com/dottorblaster/blog-images/-/blob/master/images/un-mese-tokyo-2026/IMG_7624-min.JPG)
+![Agnese che colora una tovaglietta con dovizia e peperlizia, da Paperboy a Shinjuku](https://gitlab.com/dottorblaster/blog-images/-/raw/master/images/un-mese-tokyo-2026/IMG_7624-min.JPG)
 
 [^1]: In realtà siamo già dentro la quarta ma per un assurdo dovere di cronaca mi attengo alla terza settimana.
 
