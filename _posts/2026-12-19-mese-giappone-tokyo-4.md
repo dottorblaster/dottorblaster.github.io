@@ -14,21 +14,21 @@ tags:
 - shimokitazawa
 ---
 
-E quindi, eccoci qua. Non so bene come iniziare questo post per il semplice fatto che lo sto scrivendo usando un setup completamente differente: computer fisso, solita sedia e solita scrivania. Ebbene sì: il mese a Tokyo è finito, e questo recap dell'ultima settimana lo faccio da casa[^1].
+E quindi, eccoci qua. Non so bene come iniziare questo post per il semplice fatto che lo sto scrivendo usando un setup completamente differente: computer fisso, solita sedia e solita scrivania. Ebbene sì: il **mese a Tokyo** è finito, e questo recap dell'ultima settimana lo faccio da casa[^1].
 
 Gli ultimi sette giorni sono stati un miscuglio di cose stupende, e non mi so veramente raccapezzare (in parte davvero, in parte per via del jet lag che non mi ci sta facendo capire niente in questo preciso momento) su quando sia successo cosa. Quello che porto principalmente con me sono le sensazioni di questo finale, specialmente quando la mente va di nuovo alle bevute fra amici (!), alle conversazioni nel nostro stentatissimo giapponese, ai viaggi in metro, allo splendido ultimo pomeriggio che Tokyo ci ha regalato dopo giorni di pioggia.
 
 ![Un gyu-don perché sì](https://gitlab.com/dottorblaster/blog-images/-/raw/master/images/un-mese-tokyo-2026/IMG_7886.JPG)
 
 ### 30 anni di penguin market records a Shimokitazawa
-Dato che avevo espresso il desiderio prima di partire di guardare un live a Shimokitazawa (visto anche che adoriamo Bocchi No Rokku), Agnese mi ha fatto una piccola sorpresa rivelandomi che si era informata qua e là e aveva visto che la [penguin market records](https://penguinmarket.net) festeggiava i suoi 30 anni. Per l'occasione ci sarebbero state, allo Shimokitazawa ERA, queste band:
+Dato che avevo espresso il desiderio prima di partire di guardare un live a **Shimokitazawa** (visto anche che adoriamo Bocchi No Rokku), Agnese mi ha fatto una piccola sorpresa rivelandomi che si era informata qua e là e aveva visto che la [penguin market records](https://penguinmarket.net) festeggiava i suoi 30 anni. Per l'occasione ci sarebbero state, allo Shimokitazawa ERA, queste band:
 
 - dry river string;
 - Shin Kokawa sublime band;
 - mouse on the keys;
 - sgt., con il loro primo live show dopo 10 anni di onorato servizio.
 
-L'unico problema è stato che non ci eravamo accorti che bisognava comprare i biglietti in prevendita, ma lo staff dell'ERA a cui abbiamo scritto tempestivamente si era in realtà assicurato di mettere da parte dei biglietti per le persone che venivano dall'estero, quindi ci hanno messo in una lista e una volta arrivati lì è bastato fare il nostro nome. Il Giappone ha una serie di regole di questo tipo, ma fortunatamente dato che i giapponesi sono estremamente consci di essere un popolo estremamente particolare a volte è possibile, come in questo caso, percorrere una piccola scorciatoia riservata a chi non è del posto.
+L'unico problema è stato che non ci eravamo accorti che bisognava comprare i biglietti in prevendita, ma lo staff dello **Shimokitazawa ERA** a cui abbiamo scritto tempestivamente si era in realtà assicurato di mettere da parte dei biglietti per le persone che venivano dall'estero, quindi ci hanno messo in una lista e una volta arrivati lì è bastato fare il nostro nome. Il Giappone ha una serie di regole di questo tipo, ma fortunatamente dato che i giapponesi sono estremamente consci di essere un popolo un po' particolare a volte è possibile, come in questo caso, percorrere una piccola scorciatoia riservata a chi non è del posto.
 
 Che dire: i dry river string sono stati carinissimi, la loro musica è fortemente intima e calma, in grado di arrivare al cuore in poco tempo. Lo stesso non posso dire di Shin Kokawa e la sua band. Considerando che i generi sono free jazz, jazz sperimentale e improvvisazione io personalmente sono stato in grado di capire ben poco anche se devo dire che il livello di performance dei singoli musicisti è stato impressionante.
 
@@ -49,10 +49,10 @@ Il Growing Gardener è stato messo lì con l'intento specifico di celebrare l'ap
 
 ![I peperoni giganti di Osaki](https://gitlab.com/dottorblaster/blog-images/-/raw/master/images/un-mese-tokyo-2026/IMG_7883.JPG)
 
-Nonostante io sia un grandissimo fan del lavoro remoto, mi sono trovato a pensare che se avessi l'ufficio in una zona del genere tutto sommato non sarebbe così male dover fare il "commuting" la mattina per arrivare in un posto simile. Mi fa impazzire, poi, quando l'arte non è posizionata in modo pretenzioso ma è messa a disposizione di tutti per essere toccata e fruita anche senza accorgersene, e quando l'intento artistico di una installazione incontra un effettivo uso pratico. Trovo che in questo senso Ōsaki sia progettata magistralmente: sicuramente ci saranno dei problemi anche lì, ma ho veramente avuto l'impressione di una zona pensata per la collettività.
+Nonostante io sia un grandissimo fan del lavoro remoto, mi sono trovato a pensare che se avessi l'ufficio in una zona del genere tutto sommato non sarebbe così male dover fare il "commuting" la mattina per arrivare in un posto simile. Mi fa impazzire, poi, quando l'arte non è posizionata in modo pretenzioso ma è messa a disposizione di tutti per essere toccata e fruita anche senza accorgersene, e quando l'intento artistico di una installazione incontra un effettivo uso pratico. Trovo che in questo senso **Ōsaki** sia progettata magistralmente: sicuramente ci saranno dei problemi anche lì, ma ho veramente avuto l'impressione di una zona pensata per la collettività.
 
 ### Grazie, Shinagawa
-Alla fine, l'unica cosa che davvero mi preme è fare un grosso ringraziamento a Shinagawa (in particolare a Minami Shinagawa) per l'accoglienza. Grazie ad alcune persone abbiamo addirittura avuto l'impressione, per un mese, di fare della vera vita di quartiere. A Miyuki-san e Kazunori-san vorrei fare una statua per averci sopportato e per aver condiviso così tante (in prospettiva) serate con noi, consigliandoci posti dove andare e cose da mangiare a cui non avremmo mai pensato, condividendo con noi i loro stessi amici. Vi voglio bene. Allo staff del Sukeroku Sakaba, parimenti: Shinji-san e la sua brigata sono stati il nostro porto sicuro tutte le sere in cui ci andava semplicemente di mangiare qualcosa di buono. Sicuramente il suo sushi e il suo tamagoyaki col ripieno di grongo non me li scorderò mai[^3].
+Alla fine, l'unica cosa che davvero mi preme è fare **un grosso ringraziamento a Shinagawa** (in particolare a Minami Shinagawa) per l'accoglienza. Grazie ad alcune persone abbiamo addirittura avuto l'impressione, per un mese, di fare della vera vita di quartiere. A Miyuki-san e Kazunori-san vorrei fare una statua per averci sopportato e per aver condiviso così tante (in prospettiva) serate con noi, consigliandoci posti dove andare e cose da mangiare a cui non avremmo mai pensato, condividendo con noi i loro stessi amici. Vi voglio bene. Allo staff del Sukeroku Sakaba, parimenti: Shinji-san e la sua brigata sono stati il nostro porto sicuro tutte le sere in cui ci andava semplicemente di mangiare qualcosa di buono. Sicuramente il suo sushi e il suo tamagoyaki col ripieno di grongo non me li scorderò mai[^3].
 
 ![Il sushi di Shinji-san](https://gitlab.com/dottorblaster/blog-images/-/raw/master/images/un-mese-tokyo-2026/IMG_7880.JPG)
 
